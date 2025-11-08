@@ -1,0 +1,252 @@
+@charset "utf-8";
+/* CSS Document */
+
+@import url('https://fonts.googleapis.com/css2?family=Oldenburg&family=Pacifico&display=swap" rel="stylesheet"');
+body {
+	font-family: Segoe, "Segoe UI", "DejaVu Sans", "Trebuchet MS", Verdana, "sans-serif";
+}
+/* Container */
+.container {
+	width:1080px;
+	background-color:#E4F1E7;
+	margin: 0 auto; /*center*/
+}
+/*header*/
+header{
+	position: relative;
+	margin:0;
+}
+.hero_header {
+	width:100%;
+	display:block;
+}
+/*navigation*/
+nav {
+	height: 30px;
+	background-color: #6DAE75;
+	padding-top: 15px;
+	padding-bottom: 15px;
+	padding-left: 25px;
+	text-align: center;
+	margin: 0;
+}
+nav ul {
+	display: flex;
+	align-items: center;
+	list-style: none;
+	font-family: 'Oldenburg';
+	font-size: 20px;
+	padding:0;
+	margin:0;
+}
+h1 {
+	font-family:'Oldenburg';
+	padding-left:0px;
+	font-size: 40px;
+}
+h2 {
+	font-family:'Oldenburg';
+	padding-left:3px;
+	font-size: 25px;
+}
+ul {
+	font-family: 'Oldenburg';
+	list-style: none;
+	padding:0;
+	margin: auto/*top/right/bottom/left/*/	
+}
+ul li {
+	display:inline;
+	padding-left: 30px;
+}
+ul li a{
+	text-decoration: none;
+	color:white;
+}
+ul li a:hover{
+	color:gold;
+}
+/*yhteys*/
+.yhteys {
+	padding-left: 150px;
+	font-size: 20px;
+}
+/*Main*/
+main {
+	display:block;
+	clear:both;
+	overflow: hidden;;
+}
+/*Article*/
+#article1 {
+	float:left;
+	width:800px;
+	background-color:#BBE1FB;
+	box-sizing: border-box;
+	padding: 0px 25px 25px 25px/* top /right/bottom/left*/
+}
+#section2{
+	float:left;
+	width:400px;
+	margin:0;
+	padding-top:0;
+	padding-left:20px;
+	font-family: Segoe, "Segoe UI", "DejaVu Sans", "Trebuchet MS", Verdana, "sans-serif";
+	font-size: 14px;
+}
+#profile{
+	float: right;
+	margin-top: 45px;
+	margin-left:15px;
+	margin-right:5px;
+}
+/*aside*/
+aside{
+	float:right;
+	width:280px;
+	background-color:#E4F1E7;
+	box-sizing: border-box;
+	padding: 25px 15px 25px 25px; /* top /right/bottom/left*/
+	color:black;
+	font-size: 14px;
+	text-align:justify;
+	font-family: Segoe, "Segoe UI", "DejaVu Sans", "Trebuchet MS", Verdana, "sans-serif";
+}
+/*section links*/
+section a{
+	text-decoration: none;
+	color: aqua;
+	font-family: 'Oldenburg', cursive;
+}
+section a:hover {
+	color:white;
+}
+/*social icons*/
+
+#facebook{
+	margin-right: 10px;
+	}
+#linkedin {
+	margin-right:10px;
+	}
+/*footer*/
+footer {
+	text-align: center;
+	padding: 5px;
+	background-color: #6DAE75;
+	color:white;
+	margin:0;
+}
+/*palvelut sivu*/
+#palvelu1 {
+	width:350px;
+	float:left;
+	margin:0;
+	padding-top:0;
+	padding-left:10px;
+}
+#palvelu2 {
+	width:350px;
+	float:left;
+	margin:0;
+	padding-top:0;
+	padding-left:20px;
+}
+#palvelu3{
+	width:300px;
+	float:right;
+	margin:0;
+	padding-top:0;
+	padding-right:30px;
+}
+/*kokemussivu*/
+.linkki {
+	color:#51B06F;
+	text-decoration: none;
+}
+.linkki :hover{
+	color:gold;
+}
+#kaikketkokemukset{
+	width:1080px;
+	margin: auto;
+	padding-left: 20px;
+	background-color:#E4F1E7;
+	}
+.teksti2{
+	font-family: Segoe, "Segoe UI", "DejaVu Sans", "Trebuchet MS", Verdana, "sans-serif";
+	font-size: 14px;
+	text-align: left;
+	padding: 2px 16px; /* top /right/bottom/left*/
+	color:#1B1B1B;	
+}
+
+.kortti2{
+	width: 320px;
+	background-color: #FBFBFB;
+	margin: 8px;
+	padding-bottom: 15px;
+	padding-left: 10px;
+	float:left;
+	box-shadow: 0 4px 8px 0 rgba(0,0,0,0.2)
+	}
+/*koulutussivu*/
+#kaikketkoulutus {
+	width:1080px;
+	margin: auto;
+	padding-left: 20px;
+	background-color:#E4F1E7;
+}
+#koulutus1{
+	width:450px;
+	float:left;
+	margin:0;
+	padding-top:0;
+	padding-left:30px;
+	padding-right: 20px; 
+}
+#koulutus2{
+	width:500px;
+	float:right;
+	margin:0;
+	padding-top:0;
+	padding-left:30px; 
+	padding-right:30px;
+}
+/*taidotsivu*/
+#kaikkettaidot{
+	width:1080px;
+	margin: auto;
+	padding-left: 20px;
+	background-color:#E4F1E7;
+	}
+.teksti4{
+	font-family: Segoe, "Segoe UI", "DejaVu Sans", "Trebuchet MS", Verdana, "sans-serif";
+	font-size: 14px;
+	text-align: left;
+	padding: 2px 16px; /* top /right/bottom/left*/
+	color:#1B1B1B;	
+}
+
+.kortti4{
+	width: 300px;
+	background-color: #FBFBFB;
+	margin: 8px;
+	padding-bottom: 15px;
+	padding-left: 10px;
+	float:left;
+	box-shadow: 0 4px 8px 0 rgba(0,0,0,0.2)
+	}
+/*yhteyssivu*/
+#thankyou {
+	float: left;
+	padding-left: 50px;
+	padding-right: 50px;
+}
+#teksti5 {
+	float: left;
+	width: 400px;
+}
+main {
+	padding-bottom:0;
+}
